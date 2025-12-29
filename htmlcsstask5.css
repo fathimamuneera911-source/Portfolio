@@ -1,0 +1,34 @@
+h1{
+    color: blue; 
+    background-color: bisque;
+    text-align: center;
+}
+p{
+    color: black; 
+    font-size: 20px;
+    font-family: Verdana;
+    text-align: center;
+    margin: 40px 40px 50px 30px; 
+}
+body{
+    background-color: white;
+    background-image: url("html-css-full-course-20-11-2024.jpg");
+    background-size: cover;
+    background-repeat: repeat-y;
+    border: 5px outset green;
+}
+tr {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    text-align: left;
+    
+    line-height: normal;
+    letter-spacing: 2px;
+    text-decoration: violet;
+
+}
+td{
+    background-color: darkseagreen;
+
+}

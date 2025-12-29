@@ -1,0 +1,27 @@
+body
+{
+    background: #833AB4;
+    background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 20%, rgba(252, 176, 69, 1) 100%);
+}
+h1
+{
+    padding:70px;
+    letter-spacing: 5px;
+     
+}
+h4{
+    position: relative;
+    bottom: 50px;
+}
+.b
+{
+    position: relative;
+    top: 70px;
+}
+.pp
+{
+    position: relative;
+    top: 60px;
+}
+
+    

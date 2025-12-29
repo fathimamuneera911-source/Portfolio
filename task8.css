@@ -1,0 +1,67 @@
+body
+{
+    background-image: url("cute.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    background-size: cover;
+    justify-content: center;
+}
+.box
+{
+    width: 400px;
+    height: 400px;
+    padding: 15px;
+    margin: 100px;
+    background: rgba(255, 255, 255, 0);
+    border: 50px;
+    border-radius: 25px;
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+    
+}
+h1
+{
+    color: white;
+}
+h3{
+    color: white;
+}
+input
+{
+    width: 350px;
+    padding: 10px;
+    margin: 5px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+}
+.login-btn
+{
+    width: 375px;
+    padding: 10px;
+    background-color: green;
+    color: white;
+}
+.forget
+{
+    position: relative;
+    top: 40px;
+    color: white;
+}
+hr{
+    position: relative;
+    top: 40px;
+}
+.not-member
+{
+    color: white;
+    position: relative;
+    top: 40px;
+}
+.signup-btn
+{
+    position: relative;
+    top: 50px;
+    border-radius: 50px;
+    width: 100px;
+    height: 30px;
+}

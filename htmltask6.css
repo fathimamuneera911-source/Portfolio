@@ -1,0 +1,41 @@
+.he
+{
+background-color: aqua;
+font-family: 'Times New Roman', Times, serif;
+font-size: larger;
+padding: 20px;
+margin-top: 20px;
+}
+.ie
+{
+background-color: aqua;
+font-family: 'Times New Roman', Times, serif;
+font-size: larger;
+padding: 20px;
+margin-top: 20px;
+position: left;
+}
+.oe
+{
+background-color: aqua;
+font-family: 'Times New Roman', Times, serif;
+font-size: larger;
+padding: 20px;
+margin-top: 20px;
+}
+body{
+    background-color: navajowhite;
+}
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+ol{
+    list-style: lower-latin;
+    font-size: x-large;
+    list-style: ;
+}
+ul{
+    list-style: square;
+    font-size: x-large;
+}
